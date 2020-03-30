@@ -8,6 +8,12 @@ Returns all total cases, recovery, and deaths.
 ## .INPUTS
 None. You cannot pipe objects to Get-CovidWorldStats
 
+Active    : 536625  
+Recovered : 151312  
+Deaths    : 33966  
+Cases     : 721903  
+Updated   : 30/03/2020 02:08:07  
+
 ## .OUTPUTS
 System.String. Get-CovidWorldStats returns a string of all total cases, recovery, and deaths.
 
