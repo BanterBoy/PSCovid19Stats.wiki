@@ -4,10 +4,6 @@ Command used to extract historical data from the NovelCOVID API (github.com/Nove
 ## .DESCRIPTION
 Command used to extract historical data from the NovelCOVID API (github.com/NovelCOVID/API)
 
-## .PARAMETER Country
-This is a mandatory field which you can enter manually or using tab to cycle through the options.
-This field uses the standard [ISO Country Codes](https://en.wikipedia.org/wiki/List_of_ISO_3166_country_codes)
-
 ## .INPUTS
 None. You cannot pipe objects to Get-CovidHistoricalData
 
