@@ -20,7 +20,7 @@ DeathsPerOneMillion TodayCases CasesPerOneMillion Deaths Critical Active Recover
 ''''''''''''''''''
 
 ## .LINK
-Online version: https://github.com/BanterBoy/PSCovid19Stats/wiki
+Online version: https://github.com/BanterBoy/PSCovid19Stats/wiki/Get-CovidCountriesStats
 
 ## .NOTES
 **Author:**     Luke Leigh
