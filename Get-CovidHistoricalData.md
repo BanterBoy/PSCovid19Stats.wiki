@@ -3,6 +3,7 @@ Command used to extract historical data from the NovelCOVID API (github.com/Nove
 
 ## .DESCRIPTION
 Command used to extract historical data from the NovelCOVID API (github.com/NovelCOVID/API)
+Get historical data from the start of 2020. (JHU CSSE GISand Data).
 
 ## .INPUTS
 None. You cannot pipe objects to Get-CovidHistoricalData
