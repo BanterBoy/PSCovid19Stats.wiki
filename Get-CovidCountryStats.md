@@ -12,8 +12,8 @@ This field uses the standard [ISO Country Codes](https://en.wikipedia.org/wiki/L
 None. You cannot pipe objects to Get-CovidCountryStats
 
 ## .OUTPUTS
-System.String. Get-CovidCountryStats returns a string with all of the Covid-19 stats for every
-country affected
+System.String. Get-CovidCountryStats returns a string with all of the Covid-19 stats for every the specified
+country.
 
 ## .EXAMPLE
 PS C:\GitRepos> Get-CovidCountryStats -Country UK
