@@ -17,7 +17,6 @@ DeathsPerOneMillion | TodayCases | CasesPerOneMillion | Deaths | Critical | Acti
 ------------------- | ---------- | ------------------ | ------ | -------- | ------ | --------- | ------- | ----------- | -----
 0.07 | 0 | 0.5 | 1 | 0 | 6 | 0 | Zimbabwe | 0 | 7
 0 | 1 | 2 | 0 | 0 | 29 | 0 | Zambia | 0 | 29
-''''''''''''''''''
 
 ## .LINK
 Online version: https://github.com/BanterBoy/PSCovid19Stats/wiki/Get-CovidCountriesStats
