@@ -3,6 +3,7 @@ Command used to extract data (Country Stats) from the NovelCOVID API (github.com
 
 ## .DESCRIPTION
 Command used to extract data (Country Stats) from the NovelCOVID API (github.com/NovelCOVID/API)
+Returns data of all countries that has COVID-19.
 
 ## .INPUTS
 None. You cannot pipe objects to Get-CovidCountryStats
