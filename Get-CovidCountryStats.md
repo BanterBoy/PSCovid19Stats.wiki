@@ -3,6 +3,7 @@ Command used to extract data (Country Stats) from the NovelCOVID API (github.com
 
 ## .DESCRIPTION
 Command used to extract data (Country Stats) from the NovelCOVID API (github.com/NovelCOVID/API)
+Returns data of a specific country.
 
 ## .PARAMETER Country
 This is a mandatory field which you can enter manually or using tab to cycle through the options.
