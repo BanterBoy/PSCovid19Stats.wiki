@@ -14,16 +14,16 @@ System.String. Show-CountryCodes returns a string with all of the ISO Country Co
 PS C:\GitRepos> Show-CountryCodes
 Code Name
 ---- ----
-AF   Afghanistan
-AX   Åland Islands
-AL   Albania
-DZ   Algeria
-AS   American Samoa
-AD   Andorra
-AO   Angola
-AI   Anguilla
-AQ   Antarctica
-...............
+AF   Afghanistan  
+AX   Åland Islands  
+AL   Albania  
+DZ   Algeria  
+AS   American Samoa  
+AD   Andorra  
+AO   Angola  
+AI   Anguilla  
+AQ   Antarctica  
+...............  
 
 ## .LINK
 https://github.com/BanterBoy/PSCovid19Stats/wiki/Show-CountryCodes
