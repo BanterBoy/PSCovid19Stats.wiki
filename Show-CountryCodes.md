@@ -11,7 +11,7 @@ None. You cannot pipe objects to Show-CountryCodes
 System.String. Show-CountryCodes returns a string with all of the ISO Country Codes.
 
 ## .EXAMPLE
-PS C:\GitRepos> Show-CountryCodes
+PS C:\GitRepos> Show-CountryCodes  
 Code Name  
 ---- ----  
 AF   Afghanistan  
