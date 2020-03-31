@@ -12,8 +12,8 @@ System.String. Show-CountryCodes returns a string with all of the ISO Country Co
 
 ## .EXAMPLE
 PS C:\GitRepos> Show-CountryCodes
-Code Name
----- ----
+Code Name  
+---- ----  
 AF   Afghanistan  
 AX   Åland Islands  
 AL   Albania  
