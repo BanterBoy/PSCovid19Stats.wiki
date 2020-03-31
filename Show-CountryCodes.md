@@ -23,7 +23,7 @@ AD   Andorra
 AO   Angola  
 AI   Anguilla  
 AQ   Antarctica  
-...............  
+---- ----  
 
 ## .LINK
 https://github.com/BanterBoy/PSCovid19Stats/wiki/Show-CountryCodes
