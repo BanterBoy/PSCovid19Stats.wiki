@@ -1,27 +1,67 @@
 ## .SYNOPSIS
-Command used to extract Data for all Returns all total cases, recovery, and deaths from the NovelCOVID API (github.com/NovelCOVID/API)
+Command used to extract data (Global Stats) from the NovelCOVID API (github.com/NovelCOVID/API).
 
 ## .DESCRIPTION
-Command used to extract John HOpkins CSSE Data from the NovelCOVID API (github.com/NovelCOVID/API)
-Returns all total cases, recovery, and deaths.
+This command can be used to extract data (Global Stats) from the NovelCOVID API (github.com/NovelCOVID/API). It will extract the global statistics and includes: cases, deaths, recovered, time last updated, and active cases. This data is updated every 10 minutes.
 
 ## .INPUTS
-None. You cannot pipe objects to Get-CovidWorldStats
+None. You cannot pipe objects to Get-CovidAllStats
 
 ## .OUTPUTS
-System.String. Get-CovidWorldStats returns a string of all total cases, recovery, and deaths.
+System.String. Get-CovidAllStats returns a string with all of the stats for every country affected with Covid-19.
 
 ## .EXAMPLE
-PS C:\GitRepos> Get-CovidWorldStats
+Get-CovidAllStats
 
-Active    : 536625  
-Recovered : 151312  
-Deaths    : 33966  
-Cases     : 721903  
-Updated   : 30/03/2020 02:08:07  
+deathsPerOneMillion    : 57.3
+activePerOneMillion    : 451.07
+oneDeathPerPeople      : 0
+deaths                 : 446666
+oneTestPerPeople       : 0
+critical               : 54576
+oneCasePerPeople       : 0
+criticalPerOneMillion  : 7.04
+active                 : 3498202
+recovered              : 4341839
+tests                  : 117370255
+casesPerOneMillion     : 1063
+updated                : 1592390360372
+todayRecovered         : 39052
+recoveredPerOneMillion : 559.85
+testsPerOneMillion     : 15134.07
+todayCases             : 35483
+todayDeaths            : 1478
+population             : 7755366723
+affectedCountries      : 215
+cases                  : 8286707
+
+## .EXAMPLE
+Get-CovidAllStats -yesterday
+
+deathsPerOneMillion    : 57.3
+activePerOneMillion    : 451.14
+oneDeathPerPeople      : 0
+deaths                 : 446667
+oneTestPerPeople       : 0
+critical               : 54576
+oneCasePerPeople       : 0
+criticalPerOneMillion  : 7.04
+active                 : 3498778
+recovered              : 4341848
+tests                  : 117386313
+casesPerOneMillion     : 1063
+updated                : 1592390960163
+todayRecovered         : 39061
+recoveredPerOneMillion : 559.85
+testsPerOneMillion     : 15136.14
+todayCases             : 36069
+todayDeaths            : 1479
+population             : 7755366723
+affectedCountries      : 215
+cases                  : 8287293
 
 ## .LINK
-https://github.com/BanterBoy/PSCovid19Stats/wiki/Get-CovidWorldStats
+Online version: https://github.com/BanterBoy/PSCovid19Stats/wiki/Get-CovidAllStats
 
 ## .NOTES
 **Author:** Luke Leigh  
