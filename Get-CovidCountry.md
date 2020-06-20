@@ -10,14 +10,14 @@ This is a mandatory field which you can enter manually or using tab to cycle thr
 This field uses the standard [ISO Country Codes](https://en.wikipedia.org/wiki/List_of_ISO_3166_country_codes)
 
 ## .INPUTS
-None. You cannot pipe objects to Get-CovidCountryStats
+None. You cannot pipe objects to Get-CovidCountry
 
 ## .OUTPUTS
-System.String. Get-CovidCountryStats returns a string with all of the Covid-19 stats for every the specified
+System.String. Get-CovidCountry returns a string with all of the Covid-19 stats for every the specified
 country.
 
 ## .EXAMPLE
-PS C:\GitRepos> Get-CovidCountryStats -Country UK
+PS C:\GitRepos> Get-CovidCountry -Country UK
 
 DeathsPerOneMillion : 18  
 TodayCases          : 2433  
@@ -31,7 +31,7 @@ TodayDeaths         : 209
 Cases               : 19522  
 
 ## .LINK
-https://github.com/BanterBoy/PSCovid19Stats/wiki/Get-CovidCountryStats
+https://github.com/BanterBoy/PSCovid19Stats/wiki/Get-CovidCountry
 
 ## .NOTES
 **Author:** Luke Leigh  
