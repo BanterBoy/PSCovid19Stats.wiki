@@ -5,13 +5,13 @@ Command used to extract data (Global Stats) from the NovelCOVID API (github.com/
 This command can be used to extract data (Global Stats) from the NovelCOVID API (github.com/NovelCOVID/API). It will extract the global statistics and includes: cases, deaths, recovered, time last updated, and active cases. This data is updated every 10 minutes.
 
 ## .INPUTS
-None. You cannot pipe objects to Get-CovidWorldStats
+None. You cannot pipe objects to Get-CovidWorld
 
 ## .OUTPUTS
-System.String. Get-CovidWorldStats returns a string with all of the stats for every country affected with Covid-19.
+System.String. Get-CovidWorld returns a string with all of the stats for every country affected with Covid-19.
 
 ## .EXAMPLE
-Get-CovidWorldStats
+Get-CovidWorld
 
 deathsPerOneMillion    : 57.3
 activePerOneMillion    : 451.07
@@ -36,7 +36,7 @@ affectedCountries      : 215
 cases                  : 8286707
 
 ## .EXAMPLE
-Get-CovidWorldStats -yesterday
+Get-CovidWorld -yesterday
 
 deathsPerOneMillion    : 57.3
 activePerOneMillion    : 451.14
@@ -61,7 +61,7 @@ affectedCountries      : 215
 cases                  : 8287293
 
 ## .LINK
-Online version: https://github.com/BanterBoy/PSCovid19Stats/wiki/Get-CovidWorldStats
+Online version: https://github.com/BanterBoy/PSCovid19Stats/wiki/Get-CovidWorld
 
 ## .NOTES
 **Author:** Luke Leigh  
